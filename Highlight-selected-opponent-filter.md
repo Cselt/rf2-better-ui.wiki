@@ -1,1 +1,1 @@
-![alt text](images/oppoenent_filter.gif "Highlight opponent filter")
+![alt text](images/opponent_filter.gif "Highlight opponent filter")
