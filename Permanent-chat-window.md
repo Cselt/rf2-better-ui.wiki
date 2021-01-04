@@ -1,0 +1,1 @@
+Add a permanent chat window below the camera view.
