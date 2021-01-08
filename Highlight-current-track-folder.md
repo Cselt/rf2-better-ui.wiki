@@ -1,0 +1,1 @@
+In the setup popup highlight the current track folder name
